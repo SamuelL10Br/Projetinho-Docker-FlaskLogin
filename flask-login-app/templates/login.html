@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Entrar{% endblock %}
+{% block content %}
+<div class="card">
+  <h2>Entrar</h2>
+  <form method="post">
+    <input name="email" type="email" placeholder="Email" required />
+    <input name="password" type="password" placeholder="Senha" required />
+    <button type="submit">Entrar</button>
+  </form>
+  <div class="links">
+    <span>Não tem conta?</span>
+    <a href="/register">Criar conta</a>
+  </div>
+</div>
+{% endblock %}
